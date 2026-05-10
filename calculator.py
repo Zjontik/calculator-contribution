@@ -15,3 +15,6 @@ elif sign=="/":
       print(f"div of numbers {num1 / num2}")
 else:
      print("invlid sign /////")
+     # My Contribution: square calculator
+num3 = int(input("enter number to square:"))
+print(f"square of number is {num3 * num3}")
